@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Redirecting...</title>
+  <script>
+    // Assistive Robots Study — Random Assignment
+    const links = [
+      "https://app.opinionx.co/preview/8558213a-4dcb-459c-9d1d-0ab371793d08/survey", // Guide Dog
+      "https://app.opinionx.co/preview/8757d437-d62a-49df-9c4c-2fbc43b0dfe1/intro",  // Delivery Robot
+      "https://app.opinionx.co/preview/6c58e8f4-4fa2-4900-b618-9ebb0e0aebac/intro"   // Drone Robot
+    ];
+
+    // 随机选择一个链接
+    const randomLink = links[Math.floor(Math.random() * links.length)];
+
+    // 自动跳转
+    window.location.href = randomLink;
+  </script>
+</head>
+<body>
+  <p style="font-size: 16px; font-family: sans-serif;">
+    Redirecting to your assigned study...
+  </p>
+</body>
+</html>
